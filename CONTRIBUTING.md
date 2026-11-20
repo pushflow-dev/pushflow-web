@@ -36,7 +36,7 @@ CI runs the same on every push and pull request to `main`.
 
 ## Releasing to npm
 
-The package is `pushflow` on npm. It has no dependencies: the core is bundled into `dist/index.js` and its types are
+The package is `pushflow-web` on npm. It has no dependencies: the core is bundled into `dist/index.js` and its types are
 in `dist/core/`.
 
 1. Raise `version` in `package.json` and `LIBRARY.version` in `src/context.ts` (the version the SDK reports with

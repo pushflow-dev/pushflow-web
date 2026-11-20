@@ -1463,9 +1463,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pushflow@workspace:.":
+"pushflow-web@workspace:.":
   version: 0.0.0-use.local
-  resolution: "pushflow@workspace:."
+  resolution: "pushflow-web@workspace:."
   dependencies:
     "@eslint/js": "npm:^10.0.1"
     eslint: "npm:^10.14.0"

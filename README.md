@@ -1,4 +1,4 @@
-# pushflow
+# pushflow-web
 
 The [PushFlow](https://pushflow.ir) SDK for websites: page views, events, user identity, in-site messages and Web
 Push. No dependencies, TypeScript types included.
@@ -8,15 +8,15 @@ Full documentation (in Persian): [pushflow.ir/docs/web](https://pushflow.ir/docs
 ## Install
 
 ```bash
-npm install pushflow
+npm install pushflow-web
 # or
-yarn add pushflow
+yarn add pushflow-web
 # or
-pnpm add pushflow
+pnpm add pushflow-web
 ```
 
 ```ts
-import { createPushFlow } from "pushflow";
+import { createPushFlow } from "pushflow-web";
 
 export const pushflow = createPushFlow({
   apiKey: "pf_pk_...", // the workspace's public key: Settings → SDK in the dashboard
@@ -104,7 +104,7 @@ Build template elements with `textContent`, not `innerHTML`: field values are pe
 
 1. Create VAPID keys in the dashboard (Settings → Channels → Web Push).
 2. Serve the service worker from the root of your site: browsers only accept same-origin service workers. Copy
-   `node_modules/pushflow/dist/pushflow-sw.js` to your static files (for example `public/pushflow-sw.js`), and again
+   `node_modules/pushflow-web/dist/pushflow-sw.js` to your static files (for example `public/pushflow-sw.js`), and again
    after updating the package. If your site already has a root service worker, load ours from it with
    `importScripts("/pushflow-sw.js")` and set `serviceWorkerPath` to yours.
 3. Call `pushflow.subscribeToPush()` from a user gesture (a "Notify me" button). It resolves to `"subscribed"`,
