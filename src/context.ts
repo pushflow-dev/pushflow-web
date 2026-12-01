@@ -1,6 +1,6 @@
 import type { Properties } from "./core/index.js";
 
-export const LIBRARY = { name: "pushflow-web", version: "0.1.0" } as const;
+export const LIBRARY = { name: "pushflow-web", version: "1.0.0" } as const;
 const UTM = ["source", "medium", "campaign", "term", "content"] as const;
 
 /** UTM parameters of the landing URL, kept for the session so later events stay attributed. */

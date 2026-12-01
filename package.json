@@ -1,6 +1,6 @@
 {
   "name": "pushflow-web",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "PushFlow SDK for websites: page views, events, user identity, in-site messages and Web Push",
   "keywords": [
     "pushflow",
