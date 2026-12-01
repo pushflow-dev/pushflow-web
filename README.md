@@ -128,8 +128,8 @@ Web Push needs HTTPS (`localhost` works for development).
 
 ## Contributing
 
-Bug reports and pull requests: [github.com/pushflow-dev/pushflow](https://github.com/pushflow-dev/pushflow). Building,
-testing and releasing: [CONTRIBUTING.md](https://github.com/pushflow-dev/pushflow/blob/main/CONTRIBUTING.md).
+Bug reports and pull requests: [github.com/pushflow-dev/pushflow-web](https://github.com/pushflow-dev/pushflow-web). Building,
+testing and releasing: [CONTRIBUTING.md](https://github.com/pushflow-dev/pushflow-web/blob/main/CONTRIBUTING.md).
 
 ## License
 

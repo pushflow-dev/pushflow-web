@@ -1,6 +1,6 @@
 {
   "name": "pushflow-web",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "PushFlow SDK for websites: page views, events, user identity, in-site messages and Web Push",
   "keywords": [
     "pushflow",
@@ -13,11 +13,11 @@
   ],
   "homepage": "https://pushflow.ir/docs/web/",
   "bugs": {
-    "url": "https://github.com/pushflow-dev/pushflow/issues"
+    "url": "https://github.com/pushflow-dev/pushflow-web/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pushflow-dev/pushflow.git"
+    "url": "git+https://github.com/pushflow-dev/pushflow-web.git"
   },
   "license": "MIT",
   "author": "PushFlow (https://pushflow.ir)",
